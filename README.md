@@ -22,3 +22,11 @@ RAG
     {
   "question": "According to the blog post, how is the test scored and what does a score of 10 mean?"
 }
+
+
+8)Test Chat in POST/chat
+{
+  "session_id": "1",
+  "question": "How long does the Joel Test take?"
+}
+
